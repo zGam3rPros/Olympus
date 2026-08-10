@@ -1,0 +1,20 @@
+config-version: 1
+status: BALANCE_V1
+
+max-prestige: 100
+rank-reset: A
+money-reset: true
+
+money-multiplier-formula:
+  type: EXPONENTIAL_INTERPOLATION
+  prestige-0: 1.0
+  prestige-100: 12.0
+
+cost-formula:
+  type: GEOMETRIC
+  base-cost: 500000000
+  growth-per-prestige: 1.22
+
+targets:
+  prestige-100-total-hours-min: 150
+  prestige-100-total-hours-max: 250

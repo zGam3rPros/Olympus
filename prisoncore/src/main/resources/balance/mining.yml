@@ -1,0 +1,11 @@
+config-version: 1
+status: BALANCE_V1
+
+# At 20 valid blocks/second with the current Rank curve, this targets roughly
+# 3.6 hours for the first A-Z run before enchants and boosters.
+base-block-value: 1000
+base-pickaxe-xp-per-block: 1
+base-tokens-per-block: 0
+
+simulation:
+  baseline-blocks-per-second: 20

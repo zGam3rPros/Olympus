@@ -1,0 +1,16 @@
+config-version: 1
+status: BALANCE_V1
+
+world-name: mines_world
+grid-columns: 1000
+cell-spacing: 96
+center-y: 64
+
+size:
+  prestige-0: 35
+  prestige-100: 75
+  maximum-player-prestige: 100
+
+reset:
+  remaining-threshold-percent: 15
+  maximum-blocks-per-tick: 4096

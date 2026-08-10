@@ -1,0 +1,22 @@
+schema-version: 1
+components:
+  paper:
+    version: '26.2-111'
+    target: server/paper.jar
+    url: https://fill-data.papermc.io/v1/objects/3ec81e3ea50cc6090b94aab024491846a202702e8a874308a5d7510f6b3aa012/paper-26.2-111.jar
+    sha256: 3ec81e3ea50cc6090b94aab024491846a202702e8a874308a5d7510f6b3aa012
+  luckperms:
+    version: '5.5.71'
+    target: server/plugins/LuckPerms-Bukkit.jar
+    url: https://download.luckperms.net/1658/bukkit/loader/LuckPerms-Bukkit-5.5.71.jar
+    sha256: 49cecb66fa1fd22a133039a490e9c1e5095a238e7cd66eb9d2a16fe6c897550d
+  essentialsx:
+    version: '2.22.0'
+    target: server/plugins/EssentialsX-2.22.0.jar
+    url: https://github.com/EssentialsX/Essentials/releases/download/2.22.0/EssentialsX-2.22.0.jar
+    sha256: bda4685105977fca2e209820a9f0ad24275bd103390a03236f38e59bfdac58e6
+  essentialsx-spawn:
+    version: '2.22.0'
+    target: server/plugins/EssentialsXSpawn-2.22.0.jar
+    url: https://github.com/EssentialsX/Essentials/releases/download/2.22.0/EssentialsXSpawn-2.22.0.jar
+    sha256: dd5377c4c921b9b67814209f4f6646ffbb959729003e721ec5e63c47c7c010b8

@@ -1,0 +1,10 @@
+config-version: 1
+
+# BALANCE V1 provisional. All multipliers are easy to adjust and Zeus never exceeds
+# the approved ceiling of +20% Money, +10% Tokens and +10% Pickaxe XP.
+tiers:
+  NONE:       { money: '1.00', tokens: '1.00', pickaxe-xp: '1.00', private-vaults: 1, homes: 1 }
+  SEMI_DIOS:  { money: '1.05', tokens: '1.02', pickaxe-xp: '1.02', private-vaults: 2, homes: 2 }
+  POSEIDON:   { money: '1.10', tokens: '1.05', pickaxe-xp: '1.05', private-vaults: 3, homes: 3 }
+  HADES:      { money: '1.15', tokens: '1.08', pickaxe-xp: '1.08', private-vaults: 4, homes: 4 }
+  ZEUS:       { money: '1.20', tokens: '1.10', pickaxe-xp: '1.10', private-vaults: 5, homes: 5 }

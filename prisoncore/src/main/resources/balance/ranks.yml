@@ -1,0 +1,20 @@
+config-version: 1
+status: BALANCE_V1
+
+# Rank A is index 0 and Z is index 25.
+cost-formula:
+  type: GEOMETRIC
+  base-cost: 25000
+  growth-per-rank: 1.55
+
+sale-multiplier-formula:
+  type: EXPONENTIAL_INTERPOLATION
+  rank-a: 1.0
+  rank-z: 14.0
+
+targets:
+  first-a-to-z-hours-min: 3
+  first-a-to-z-hours-max: 5
+
+# These values are intentionally centralized. Telemetry will be used to tune
+# them without changing RankService or the database schema.

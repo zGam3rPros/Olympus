@@ -1,0 +1,56 @@
+name: PrisonCore
+version: ${version}
+main: com.olympusprison.prisoncore.PrisonCorePlugin
+description: Core gameplay platform for Olympus Prison.
+api-version: '26.2'
+load: POSTWORLD
+authors: [zGam3rPros]
+dependencies:
+  server:
+    LuckPerms:
+      load: BEFORE
+      required: true
+      join-classpath: true
+permissions:
+  olympus.player.profile:
+    default: true
+  olympus.player.rank:
+    default: true
+  olympus.player.rankup:
+    default: true
+  olympus.player.prestige:
+    default: true
+  olympus.player.balance:
+    default: true
+  olympus.player.tokens:
+    default: true
+  olympus.player.mine:
+    default: true
+  olympus.player.pickaxe:
+    default: true
+  olympus.player.enchants:
+    default: true
+  olympus.staff.helper:
+    default: op
+  olympus.staff.moderator:
+    default: op
+  olympus.staff.admin:
+    default: op
+  olympus.staff.owner:
+    default: op
+  olympus.vip.semi_dios:
+    default: false
+  olympus.vip.poseidon:
+    default: false
+  olympus.vip.hades:
+    default: false
+  olympus.vip.zeus:
+    default: false
+  olympus.admin.balance:
+    default: op
+  olympus.admin.emergency:
+    default: op
+  olympus.admin.season:
+    default: op
+  olympus.admin.rollback:
+    default: op

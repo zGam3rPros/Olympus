@@ -1,0 +1,139 @@
+config-version: 1
+status: BALANCE_V1_OWNER_REVISION_2026_08_10
+
+# El coste acumulado al máximo se aproxima a target-max-cost.
+# cost-exponent controla cuánto se encarecen los niveles finales.
+token-finder:
+  minimum-chance: 0.20
+  maximum-chance: 0.60
+
+proc-chances:
+  key-finder: { minimum: 0.0002, maximum: 0.005 }
+  lucky-mining: { minimum: 0.0001, maximum: 0.01 }
+  lucky-block: { minimum: 0.00001, maximum: 0.002 }
+  multiplier: { minimum: 0.0000005, maximum: 0.00002 }
+  token-storm: { minimum: 0.000001, maximum: 0.0005 }
+  key-storm: { minimum: 0.0000002, maximum: 0.0002 }
+  jackpot: { minimum: 0.00000001, maximum: 0.00002 }
+  storm-duration-seconds: 10
+
+world-effects:
+  explosive-chance-by-level: [0.15, 0.27, 0.39, 0.50, 0.60]
+  excavation-chance-by-level: [0.10, 0.20, 0.30, 0.40]
+  devastation-chance-by-level: [0.20, 0.30, 0.40, 0.50, 0.60]
+  jackhammer-minimum-chance: 0.01
+  jackhammer-maximum-chance: 0.20
+
+enchants:
+  EFFICIENCY:
+    name: Eficiencia
+    material: DIAMOND_PICKAXE
+    max-level: 100
+    target-max-cost: '2500'
+    cost-exponent: 1.25
+    unlock: { prestige: 0, level: 1 }
+    description: 'Escala la velocidad hasta el minado instantáneo.'
+  FORTUNE:
+    name: Fortuna
+    material: EMERALD
+    max-level: 10000
+    target-max-cost: '5000000'
+    cost-exponent: 1.40
+    unlock: { prestige: 0, level: 1 }
+    description: 'Aumenta progresivamente el dinero por bloque.'
+  TOKEN_FINDER:
+    name: Buscador de Tokens
+    material: SUNFLOWER
+    max-level: 1000
+    target-max-cost: '2000000'
+    cost-exponent: 1.45
+    unlock: { prestige: 0, level: 1 }
+    description: 'Probabilidad de tokens: 20% hasta 60%.'
+  EXPLOSIVE:
+    name: Explosivo
+    material: TNT
+    max-level: 5
+    target-max-cost: '250000'
+    cost-exponent: 1.35
+    unlock: { prestige: 0, level: 50 }
+    description: 'Rompe 3, 5, 8, 12 o 14 bloques cercanos.'
+  KEY_FINDER:
+    name: Buscador de Llaves
+    material: TRIPWIRE_HOOK
+    max-level: 1000
+    target-max-cost: '2000000'
+    cost-exponent: 1.50
+    unlock: { prestige: 0, level: 100 }
+    description: 'Encuentra llaves Mortal, Hero y Demigod.'
+  TOKEN_GREED:
+    name: Avaricia de Tokens
+    material: GOLD_INGOT
+    max-level: 1000
+    target-max-cost: '5000000'
+    cost-exponent: 1.50
+    unlock: { prestige: 0, level: 200 }
+    description: 'Aumenta los tokens recibidos por activación.'
+  LUCKY_MINING:
+    name: Minería Afortunada
+    material: RABBIT_FOOT
+    max-level: 1000
+    target-max-cost: '10000000'
+    cost-exponent: 1.55
+    unlock: { prestige: 0, level: 350 }
+    description: 'Activa recompensas variadas durante la minería.'
+  EXCAVATION:
+    name: Excavación
+    material: GOLDEN_PICKAXE
+    max-level: 4
+    target-max-cost: '5000000'
+    cost-exponent: 1.40
+    unlock: { prestige: 0, level: 500 }
+    description: 'Mina un área horizontal de 4x4, 5x5, 6x6 o 7x7.'
+  LUCKY_BLOCK:
+    name: Bloque de la Suerte
+    material: GOLD_BLOCK
+    max-level: 1000
+    target-max-cost: '50000000'
+    cost-exponent: 1.60
+    unlock: { prestige: 0, level: 750 }
+    description: 'Puede invocar una recompensa especial de loot.'
+  MULTIPLIER:
+    name: Multiplicador
+    material: NETHER_STAR
+    max-level: 5
+    target-max-cost: '100000000'
+    cost-exponent: 1.45
+    unlock: { prestige: 1, level: 250 }
+    description: 'Puede otorgar pequeños multiplicadores permanentes.'
+  JACKHAMMER:
+    name: Martillo Neumático
+    material: IRON_PICKAXE
+    max-level: 1000
+    target-max-cost: '250000000'
+    cost-exponent: 1.65
+    unlock: { prestige: 2, level: 250 }
+    description: 'Perfora una línea o capa y combina con otros estilos.'
+  TOKEN_STORM:
+    name: Tormenta de Tokens
+    material: BREEZE_ROD
+    max-level: 1000
+    target-max-cost: '1000000000'
+    cost-exponent: 1.70
+    unlock: { prestige: 3, level: 500 }
+    description: 'Desata temporalmente una lluvia de tokens.'
+  KEY_STORM:
+    name: Tormenta de Llaves
+    material: WIND_CHARGE
+    max-level: 1000
+    target-max-cost: '5000000000'
+    cost-exponent: 1.75
+    unlock: { prestige: 5, level: 500 }
+    description: 'Desata una tormenta de llaves, incluso Olympian rara.'
+  JACKPOT:
+    name: Jackpot
+    material: BELL
+    max-level: 1000
+    target-max-cost: '25000000000'
+    cost-exponent: 1.80
+    unlock: { prestige: 7, level: 750 }
+    description: 'Activación endgame con recompensas extraordinarias.'

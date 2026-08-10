@@ -477,7 +477,8 @@ Do not implement exclusive progression systems that make core gameplay inaccessi
 
 Olympus uses Seasons.
 
-Season duration is currently TBD.
+Season duration is indefinite. Seasons never close automatically; only the Owner
+may deliberately close a Season after backups and confirmation.
 
 New Seasons perform a hard gameplay/economy reset.
 
