@@ -1,0 +1,29 @@
+config-version: 1
+
+development-mode: true
+
+database:
+  required: false
+  host: 127.0.0.1
+  port: 5432
+  name: olympus
+  username: olympus
+  password: olympus-local-change-me
+  pool-size: 6
+  connection-timeout-ms: 5000
+
+season:
+  active-code: development
+  display-name: Development Season
+  automatic-end: false
+
+autosave:
+  interval-seconds: 60
+  profiles-per-batch: 50
+
+pending-features:
+  item-trading: false
+  final-crate-loot: false
+  daily-rewards: false
+  olympus-pack: false
+  external-anticheat: false

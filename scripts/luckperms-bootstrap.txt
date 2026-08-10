@@ -1,0 +1,30 @@
+# Run these commands in the Paper console after the first successful startup.
+# Replace YOUR_MINECRAFT_NAME before running the final command.
+
+lp creategroup helper
+lp creategroup moderator
+lp creategroup admin
+lp creategroup owner
+lp creategroup semi_dios
+lp creategroup poseidon
+lp creategroup hades
+lp creategroup zeus
+
+lp group helper permission set olympus.staff.helper true
+lp group moderator parent add helper
+lp group moderator permission set olympus.staff.moderator true
+lp group admin parent add moderator
+lp group admin permission set olympus.staff.admin true
+lp group owner parent add admin
+lp group owner permission set olympus.staff.owner true
+lp group owner permission set olympus.admin.balance true
+lp group owner permission set olympus.admin.emergency true
+lp group owner permission set olympus.admin.season true
+lp group owner permission set olympus.admin.rollback true
+lp group owner permission set luckperms.* true
+
+lp group poseidon parent add semi_dios
+lp group hades parent add poseidon
+lp group zeus parent add hades
+
+lp user YOUR_MINECRAFT_NAME parent set owner

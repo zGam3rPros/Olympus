@@ -1,0 +1,20 @@
+config-version: 1
+status: BALANCE_V1
+
+max-level: 1000
+max-prestige: 10
+prestige-points-per-prestige: 1
+
+# XP(level -> level+1) = ceil(base + linear*level + quadratic*level^2)
+# This produces approximately 28.6M XP across ten full 1-1000 runs.
+xp-formula:
+  base: 50.0
+  linear: 1.5
+  quadratic: 0.0062
+
+secondary-block-xp:
+  direct: 1.00
+  explosive: 0.70
+  excavation: 0.65
+  jackhammer: 0.45
+  devastation: 0.78
