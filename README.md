@@ -38,6 +38,10 @@ Olympus command. They do not modify the computer-wide execution policy.
 See `docs/NOT_IN_GITHUB.md` for the complete inventory of local files and
 external dependencies intentionally excluded from GitHub.
 
+For a fresh Linux staging VPS, run `scripts/setup-vps.sh`. It downloads the
+pinned Paper, LuckPerms and EssentialsX builds, verifies their SHA-256 hashes,
+builds PrisonCore and installs the versioned Olympus plugin configuration.
+
 If WSL was just enabled, restart Windows once and run
 `scripts\finish-setup-after-reboot.cmd`. It installs Docker Desktop, waits for
 the engine, and starts the Olympus PostgreSQL container.

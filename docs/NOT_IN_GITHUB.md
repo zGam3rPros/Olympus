@@ -8,7 +8,10 @@ GitHub no lo elimina de la computadora.
 
 ## Plugins y ejecutables descargados
 
-Los siguientes binarios locales no se publicaron:
+Los siguientes binarios locales no se publicaron directamente. Sus versiones,
+URLs y hashes SHA-256 sí están versionados en
+`dependencies/server-components.yml`, y `scripts/setup-vps.sh` los descarga y
+verifica automáticamente:
 
 | Componente local | Ubicación | Motivo |
 | --- | --- | --- |
@@ -28,9 +31,9 @@ Se excluye todo el contenido generado dentro de estas carpetas:
 - `server/plugins/LuckPerms/`: base H2, caché y configuración local de
   LuckPerms. Los grupos, prefijos y permisos principales se reconstruyen desde
   `LuckPermsBootstrap` y los scripts publicados.
-- `server/plugins/Essentials/`: configuración y datos locales de EssentialsX,
-  incluidas las personalizaciones locales de mensajes. Actualmente no existe
-  todavía una plantilla versionada completa de esta carpeta.
+- `server/plugins/Essentials/`: datos de jugadores y archivos generados de
+  EssentialsX. La configuración principal y los mensajes españoles decorados
+  con OLYMPUS sí están publicados de forma segura en `config-templates/`.
 - `server/plugins/PrisonCore/`: copia desplegada de `config.yml`, balances y
   datos de ejecución. Las fuentes originales sí están publicadas bajo
   `prisoncore/src/main/resources/`.
@@ -122,8 +125,8 @@ Para evitar confusiones, estos archivos base sí forman parte de GitHub:
 
 ## Trabajo recomendado para hacer el entorno reproducible
 
-Antes de desplegar Olympus en otra computadora o VPS se debe añadir un instalador
-que descargue versiones verificadas de Paper, LuckPerms, EssentialsX y
-EssentialsXSpawn. También conviene convertir las personalizaciones necesarias de
-EssentialsX y otros plugins en plantillas seguras versionadas, sin incluir bases
-de datos, UUID, IP, historiales ni secretos.
+El instalador reproducible para Linux ya está disponible en
+`scripts/setup-vps.sh`. Antes de producción todavía se debe automatizar la
+creación del servicio systemd, firewall, rotación de logs, respaldos externos y
+restauración probada, sin incluir bases de datos, UUID, IP, historiales ni
+secretos en GitHub.
