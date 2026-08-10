@@ -35,6 +35,9 @@ followed by account/Season profile persistence.
 The `.cmd` launchers bypass PowerShell script restrictions only for the selected
 Olympus command. They do not modify the computer-wide execution policy.
 
+See `docs/NOT_IN_GITHUB.md` for the complete inventory of local files and
+external dependencies intentionally excluded from GitHub.
+
 If WSL was just enabled, restart Windows once and run
 `scripts\finish-setup-after-reboot.cmd`. It installs Docker Desktop, waits for
 the engine, and starts the Olympus PostgreSQL container.
